@@ -173,7 +173,6 @@
 		pinctrl-0 = <&bt_en_state>, <&wlan_en_state>;
 
 		vddaon-supply = <&vreg_s6a_0p95>;
-		vddasd-supply = <&vreg_l16a_3p0>;
 		vddpmu-supply = <&vreg_s6a_0p95>;
 		vddrfa0p95-supply = <&vreg_s5a_1p9>;
 		vddrfa1p3-supply = <&vreg_s8c_1p35>;
@@ -1626,6 +1625,7 @@
 		compatible = "qcom,qca6390-bt";
 		vddrfacmn-supply = <&vreg_pmu_rfa_cmn>;
 		vddaon-supply = <&vreg_pmu_aon_0p59>;
+		vddasd-supply = <&vreg_l16a_3p0>;
 		vddbtcmx-supply = <&vreg_pmu_btcmx_0p85>;
 		vddrfa0p8-supply = <&vreg_pmu_rfa_0p8>;
 		vddrfa1p2-supply = <&vreg_pmu_rfa_1p2>;
